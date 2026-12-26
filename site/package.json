@@ -18,11 +18,11 @@
     "gen:adr": "bun run scripts/gen-adr-pages.ts"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.4",
     "@fontsource-variable/anybody": "^5.3.0",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
     "astro": "^7.3.7",
-    "satteri": "^0.11.7",
+    "satteri": "^0.12.0",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
